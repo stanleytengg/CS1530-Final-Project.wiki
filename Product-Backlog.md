@@ -18,7 +18,8 @@
 17. FR17 Family/Friend Sharing
 
 ## Product Backlog Items
-FR1 Budget Management
+**FR1 Budget Management**
+
 PBI 1.1 Implementing Budget Management Framework
 * Description: Build the foundational framework for users to manage their budgets.
 * Acceptance Criteria:
@@ -31,7 +32,8 @@ PBI 1.2 Implementing Budget Summary Dashboard
     * The dashboard displays total budget, balances, and spendings.
     * The dashboard displays the trend over time.
 
-FR2 Expense Tracking
+**FR2 Expense Tracking**
+
 PBI 2.1 Implementing Expense Tracking System
 * Description: Allow the users to track their expenses.
 * Acceptance Criteria:
@@ -42,7 +44,8 @@ PBI 2.2 Enable Expense Filtering by Time.
     * Users can filter expense data by time periods (weekly, monthly, etc.)
     * Total expense within the selected time period is calculated and displayed.
 
-FR12 System Encryption
+**FR12 System Encryption**
+
 PBI 3.1 Implement User Authentication with Password Encryption
 * Description: Add secure login functionality with encryption for user credentials.
 * Acceptance Criteria:
@@ -54,7 +57,8 @@ PBI 3.2 Ensure Financial Data Encryption
     * Financial data must be encrypted using appropriate algorithms.
     * Secure protocols should be used when transmitting financial data.
 
-FR13 Secure Data Backup
+**FR13 Secure Data Backup**
+
 PBI 4.1 Implement User Authentication with Password Encryption
 * Description: Add functionality to back up user data securely every day.
 * Acceptance Criteria:
@@ -66,7 +70,8 @@ PBI 4.2 Implement Data Restoration Functionality
     * Users can select a backup by date/timestamp as the data to restore.
     * System should verify the restored data integrity.
 
-FR5 Notification System
+**FR5 Notification System**
+
 PBI 5.1 Implement Notification/Alert System
 * Description: Notify user when events (reaching budget threshold, payment reminder, etc.) happen.
 * Acceptance Criteria:
