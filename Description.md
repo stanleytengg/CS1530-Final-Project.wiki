@@ -1,1 +1,1 @@
-[scrum_description.pdf](https://github.com/user-attachments/files/18049390/scrum_description.pdf)
+[scrum_description.docx](https://github.com/user-attachments/files/18066070/scrum_description.docx)
